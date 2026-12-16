@@ -1,0 +1,2 @@
+# Ambiente completo para os experimentos e notebooks.
+-e .[nlp,neural,notebooks]
